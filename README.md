@@ -1,16 +1,24 @@
-# sign_in
+# Sign In App
 
-A new Flutter project.
+A mobile authentication screen and flow built with **Flutter**, **Dart**, and **Firebase**, focusing on clean UI design, user input validation, and cloud authentication integration. The project demonstrates practical implementation of sign-in workflows and clear user feedback during authentication states.
+
+## Key Features
+
+- **Firebase Authentication Integration:** Connects the sign-in screen with Firebase services to authenticate user credentials securely.
+- **Form & Input Validation:** Validates user inputs (such as email format and required password fields) before submitting requests.
+- **Authentication State & Feedback:** Handles loading indicators, error messages, and navigation feedback smoothly during sign-in attempts.
+- **Clean & Responsive UI:** Structured layout with reusable form widgets adaptable to different mobile screen sizes.
+- **Maintainable Code Structure:** Separates UI components and authentication logic for clarity and scalability.
+
+## Technologies Used
+
+- **Framework:** Flutter
+- **Language:** Dart
+- **Backend / Auth:** Firebase Authentication
+- **Tools:** VS Code / Android Studio, Firebase Console, Git & GitHub
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/nyc5a/sign_in.git](https://github.com/nyc5a/sign_in.git)
